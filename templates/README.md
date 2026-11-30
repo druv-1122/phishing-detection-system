@@ -85,9 +85,6 @@ straight to step 4 if you just want to run the demo.
 
 ## Limitations (good to mention proactively)
 
-- The model only looks at the **URL text itself**, not the live page
-  content, WHOIS data, or SSL certificate — a production system would
-  combine several of these signals.
 - Training data is **synthetically generated**, not collected from a
   real phishing feed, so it captures common patterns rather than every
   real-world trick.
